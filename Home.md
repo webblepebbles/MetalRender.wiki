@@ -45,3 +45,6 @@ Inspired by Nvidium (a mod for NVIDIA GPUs made by amazing Cortex), MetalRender 
 ---
 
 _MetalRender is not affiliated with Mojang, Microsoft, or Apple. Minecraft is a trademark of Mojang AB._
+
+
+Rendering. That's MetalRender.
