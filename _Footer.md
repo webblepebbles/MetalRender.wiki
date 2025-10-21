@@ -1,1 +1,0 @@
-Rendering. That's MetalRender.
